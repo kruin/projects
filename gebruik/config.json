@@ -1,0 +1,14 @@
+{
+  "version": "gebruik-20261213.1",
+  "endpoint": "https://kxeifjlsvzhseddfhucd.supabase.co/functions/v1/kruin-gebruik",
+  "key": "sb_publishable_tqxSazfzaxalqhDns7RN_Q_fC8CkgTo",
+  "origin": "https://kruin.github.io",
+  "privacy": "https://kruin.github.io/projects/gebruik/privacy.html",
+  "paths": {
+    "projects": "/projects/",
+    "3b": "/3b/",
+    "drievoet": "/drievoet/",
+    "graphlite": "/graphlite/",
+    "opengraph": "/Graph-OpenGraph/"
+  }
+}

@@ -1,0 +1,12 @@
+import fs from 'node:fs';import path from 'node:path';import crypto from 'node:crypto';
+const root=path.dirname(new URL(import.meta.url).pathname),config=JSON.parse(fs.readFileSync(path.join(root,'config.json'),'utf8'));
+const core=fs.readFileSync(path.join(root,'usage-core.mjs'),'utf8').replace(/^export /gm,'');
+const source='/* '+config.version+' */\n(()=>{\n\'use strict\';\nif(window.__kruinUsageLoaded)return;window.__kruinUsageLoaded=true;\n'+core+'\nconst config='+JSON.stringify(config)+';\n'+fs.readFileSync(path.join(root,'client.js'),'utf8')+'\n})();\n';
+const hash=crypto.createHash('sha256').update(source).digest('hex').slice(0,12),clientFile='usage-'+hash+'.js';
+fs.writeFileSync(path.join(root,clientFile),source);
+const central=config.origin+'/projects/gebruik/'+clientFile;
+const loader=`/* ${config.version}; asynchronous, no app dependency */\n(()=>{'use strict';if(window.__KruinUsageBoot)return;const project=document.currentScript?.dataset.project;let get,set;try{const store=window.localStorage;get=Storage.prototype.getItem.bind(store);set=Storage.prototype.setItem.bind(store);}catch{}window.__KruinUsageBoot={project,preferences:()=>({disabled:get?.('kruin:usage:disabled')==='1',own:get?.('kruin:usage:own')==='1'}),markOwn:()=>{try{set?.('kruin:usage:own','1');}catch{}}};const s=document.createElement('script');s.async=true;s.src=${JSON.stringify(central)};document.head.append(s);})();\n`;
+const loaderHash=crypto.createHash('sha256').update(loader).digest('hex').slice(0,12),loaderFile='gebruik-loader-'+loaderHash+'.js';
+fs.writeFileSync(path.join(root,loaderFile),loader);
+fs.writeFileSync(path.join(root,'release.json'),JSON.stringify({version:config.version,client:clientFile,loader:loaderFile,clientHash:hash,loaderHash},null,2)+'\n');
+console.log(JSON.stringify({version:config.version,client:clientFile,loader:loaderFile}));

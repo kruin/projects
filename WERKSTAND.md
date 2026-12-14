@@ -1,5 +1,18 @@
 # WERKSTAND — publiek portaal
 
+Datum: 2026-12-14. De private beheerstand blijft het centrale hervatpunt.
+
+## Actuele uitbreiding
+
+- De openbare ingangen van 3B, Drievoet, GraphLite en dit portaal zijn bereikbaar gecontroleerd. Hun aanmelding en appgegevens blijven gescheiden.
+- Gedeelde bron voor cookieloze bezoekmeting staat in `gebruik/`, met vaste inhoudshashes, privacyvoorkeuren en een beschermd overzicht via bestaande Supabase-projecttoegang. Feitelijke koppeling en starttijd per project staan in dat overzicht.
+- OpenGraph blijft ongekoppeld zolang een werkend publieksadres niet geverifieerd is.
+- Config → Beheerders en de overige gemeenschappelijke beheerfuncties blijven afzonderlijke ontwerp-/aansluittaken; deze meting verleent geen nieuwe beheerrechten.
+
+## Eerdere stand
+
+# WERKSTAND — publiek portaal
+
 Datum: 2026-12-10. Dit is een openbare, geschoonde samenvatting. De private beheerstand is het centrale hervatpunt voor uitvoerders.
 
 ## Stand
