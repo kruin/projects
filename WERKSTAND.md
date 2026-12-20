@@ -1,6 +1,13 @@
 # WERKSTAND — publiek portaal
 
-Datum: 2026-12-14. De private beheerstand blijft het centrale hervatpunt.
+Datum: 2026-12-20. De private beheerstand blijft het centrale hervatpunt.
+
+## Testersbeheer — 20 december 2026
+
+- [TESTERS.md](TESTERS.md) legt de gemeenschappelijke cyclus voor deelnemers, testkandidaten, bevindingen, hertesten, intrekken en Q/T-overdracht vast. Private projectregisters voor 3B en Drievoet voorbereid.
+- Bestaande projectbeperkingen en releaseprocedures blijven gelden. Geen extra testers uitgenodigd, geen rechten of productie-apps gewijzigd.
+- Eerstvolgende stap: bij een concrete kandidaat de tester(s), scope, cases en deadline bevestigen; bij overige projecten private beheeromgeving vaststellen. Beveiligde Config → Testers-interface en feedbackinvoer nog niet geïmplementeerd.
+
 
 ## Actuele uitbreiding
 
