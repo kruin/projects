@@ -39,3 +39,7 @@ Datum: 2026-12-10. Dit is een openbare, geschoonde samenvatting. De private behe
 5. Koppel alleen geverifieerde routes; behoud bestaande werking; publiceer na relevante regressies en expliciete goedkeuring.
 
 Volg bij elke hervatting [AGENTS.md](AGENTS.md) en de private werkstand. Geen persoonsgegevens, interne toegangsdetails of vertrouwelijke operationele notities in dit bestand.
+
+
+## Config → Testers — proefkandidaat (20 december 2026)
+Een private interactieve proefkandidaat voor 3B en Drievoet is gebouwd met gesimuleerde projectkeuze, testopdrachten, resultaten en bevindingen; 17 kerncontroles geslaagd. Browserproef geblokkeerd door ontbrekende browserinstallatie. Geen echte aanmeldingen, rechten, gegevens of productiepublicatie. De private registers blijven leidend. Vervolg: browseracceptatie, geverifieerde projectrollen en gedeelde beveiligde opslag, uitnodigings-/intrekkings- en feedbackproeven voordat het portaal wordt gekoppeld.
