@@ -12,6 +12,7 @@ Gebruikers kiezen een project; beheerders kiezen algemeen beheer of een project 
 | --- | --- |
 | [PROJECTEN.md](PROJECTEN.md) | Projectregister, aanmelding en configuratie |
 | [BEHEER.md](BEHEER.md) | Gelijkwaardig beheer, versies, publicatie en herstel |
+| [TESTERS.md](TESTERS.md) | Testers beheren, opdrachten, bevindingen en hertests |
 | [OVERDRACHT.md](OVERDRACHT.md) | Opvolging en samenwerking |
 | [AGENTS.md](AGENTS.md) | Verplichte uitvoeringsregels |
 | [WERKSTAND.md](WERKSTAND.md) | Publieke voortgang en volgende stap |
