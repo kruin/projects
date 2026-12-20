@@ -32,3 +32,7 @@ Bewaar onafhankelijke versiegebonden code- en databack-ups per project. Gebruik 
 Bij elke release gewijzigde browserresources automatisch uniek identificeren met release-ID of inhoudshash, inclusief CSS, scripts, dynamische imports, config en data. HTML en eventuele service-worker/update-manifesten revalideren. Voorkom gemengde releases; behoud lokale gebruikersdata en geldige sessies. Controleer automatisch verwijzingen op ontbrekende of verouderde resource-ID's. Test gewone heropening of F5 met eerder gevulde cache; blokkeer publicatie bij falen. Ctrl+F5 is geen gebruikersvereiste.
 
 Dit is een verplichte standaard, geen bewijs dat alle pipelines al zijn aangepast. Huidig portaal bevat alleen inline HTML/CSS; toekomstige externe resources moeten aan de standaard voldoen.
+
+## Config → Testers
+
+Volg [TESTERS.md](TESTERS.md). Eén gedeelde private registratie per project; bevoegde beheerders beheren deelnemers, testopdrachten, bevindingen en hertests. Testers zijn geen beheerders en krijgen uitsluitend projectgebonden testtoegang. Handmatige registers zijn de eerste werkroute; centrale beveiligde beheerinterface en feedbackinvoer moeten nog worden aangesloten en getest. Bestaande projectbeperkingen en afzonderlijke goedkeuring/publicatie blijven van kracht.
