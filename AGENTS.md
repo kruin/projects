@@ -26,3 +26,7 @@ Chat voor overleg en kleine taken, Work als voorkeursroute voor GitHub-uitvoerin
 Geen persoonsgegevens, echte accountregistraties, secrets, interne beveiligingsconfiguraties, private data of ongeschoonde logs in publieke bestanden, commits, issues of artifacts. Controleer de volledige diff vóór schrijven. Beschrijf publiek alleen algemene werking en veilige statusinformatie. Bij vermoeden van blootstelling: stop publicatie, meld privé en behandel volgens het incidentproces.
 
 Een gedocumenteerde regel is geen geïmplementeerde functie. Onderscheid ontwerp, uitvoering, verificatie en open tests.
+
+## Testers en overdracht
+
+Raadpleeg [TESTERS.md](TESTERS.md) en de private projectregistratie bij iedere testopdracht. Leg de exacte kandidaat, testopdrachten, feitelijke uitkomsten, bevindingen, hertests en toegangsstatus vast. Werk de private werkstand bij betekenisvolle wijzigingen bij; de publieke werkstand blijft geschoond. Geen testeruitnodiging, uitbreiding van projectscope of toegangsverlening zonder bevoegd akkoord. Testers krijgen geen beheerders- of productierechten; hun resultaat is geen releasegoedkeuring.
