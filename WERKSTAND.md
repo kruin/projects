@@ -43,3 +43,7 @@ Volg bij elke hervatting [AGENTS.md](AGENTS.md) en de private werkstand. Geen pe
 
 ## Config → Testers — proefkandidaat (20 december 2026)
 Een private interactieve proefkandidaat voor 3B en Drievoet is gebouwd met gesimuleerde projectkeuze, testopdrachten, resultaten en bevindingen; 17 kerncontroles geslaagd. Browserproef geblokkeerd door ontbrekende browserinstallatie. Geen echte aanmeldingen, rechten, gegevens of productiepublicatie. De private registers blijven leidend. Vervolg: browseracceptatie, geverifieerde projectrollen en gedeelde beveiligde opslag, uitnodigings-/intrekkings- en feedbackproeven voordat het portaal wordt gekoppeld.
+
+
+## Testers — beveiligde opslag voorbereid (20 december 2026)
+Een private SQL-proefkandidaat en acceptatieprotocol voor afzonderlijke projectopslag, revisieconflicten, audit en bevoegd beheer opgesteld. Geen database uitgerold of rechten gewijzigd. Browseracceptatie en serverproeven nog niet uitgevoerd wegens ontbrekende browserinstallatie en databaseverbinding. Eerstvolgende stap: geautoriseerde databaseverbinding herstellen, alleen-lezen bestaande projectrollen inventariseren en geïsoleerde testproeven uitvoeren. Bestaande private registers blijven leidend; geen nieuwe testers uitgenodigd.
