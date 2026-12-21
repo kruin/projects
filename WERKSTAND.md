@@ -1,6 +1,19 @@
 # WERKSTAND — publiek portaal
 
-Datum: 2026-12-20. De private beheerstand blijft het centrale hervatpunt.
+Datum: 2026-12-21. De private beheerstand blijft het centrale hervatpunt.
+
+## Projectcontrole — 21 december 2026
+
+Deze aanvulling betreft aantoonbare projectstanden uit GitHub, niet een nieuwe productieacceptatie. De private werkstand blijft leidend; onderstaande versies zijn bronversies, niet opnieuw live geverifieerd.
+
+| Project | Stand en afgerond | Openstaand / volgende stap voor bevoegde beheerder |
+| --- | --- | --- |
+| 3B | v208 in de HTML-bron; nulbanduitleg onderscheidt LKL en Contra-LKL ([broncommit](https://github.com/kruin/3b/commit/d8d53be7bdce22bc1e7d90cc2f7170df09f0779e)). | [H1](https://github.com/kruin/3b/issues/1) staat open: toets parallelcorrectie bij gelijke neuslengte. Controleer kandidaat en browserwerking vóór verdere publicatie. |
+| Drievoet | Persoonlijke ruimte drievoet-u-r3 (5 december), lokale verzameling en JSON; bezoekmeting gebruik-20261213.1 toegevoegd ([broncommit](https://github.com/kruin/drievoet/commit/27906616257c17a1d9c3f4e914dfbfc27dc9ba9d)). | Echte e-mailaflevering en online synchronisatie nog niet bevestigd. Beoordeel de actuele kandidaat in de private beheeromgeving vóór goedkeuring en publicatie. |
+| GraphLite | README noemt v3.1.0-rc.10; snapshot opslaan/openen beschreven. UP-ONLY-onderzoek gekoppeld aan Merge 2 ([broncommit](https://github.com/kruin/graphlite/commit/f855740ac6280b9000041dcb92d2b7d8f0b3b426)). | Zeven abstracte rasterproeven zijn geen grammaticale of browseracceptatie. Toets werkelijke GraphLite-coördinaten en toegestane slots volgens [onderzoeksverslag](https://github.com/kruin/graphlite/blob/main/research/UP_ONLY.md). |
+| OpenGraph | Geen geverifieerde publieksroute of actuele releaseversie. | Bevestig repository-identiteit, versie, beheerroute en werkend publieksadres voordat koppeling of bezoekmeting wordt geactiveerd. |
+
+Testers v0.2 blijft een niet-uitgevoerde opslagkandidaat; geen nieuwe acceptatie of productieaansluiting vastgesteld. De bestaande blokkades en vervolgstappen hieronder blijven gelden.
 
 ## Testersbeheer — 20 december 2026
 
