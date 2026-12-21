@@ -60,3 +60,7 @@ Een private interactieve proefkandidaat voor 3B en Drievoet is gebouwd met gesim
 
 ## Testers — beveiligde opslag voorbereid (20 december 2026)
 Een private SQL-proefkandidaat en acceptatieprotocol voor afzonderlijke projectopslag, revisieconflicten, audit en bevoegd beheer opgesteld. Geen database uitgerold of rechten gewijzigd. Browseracceptatie en serverproeven nog niet uitgevoerd wegens ontbrekende browserinstallatie en databaseverbinding. Eerstvolgende stap: geautoriseerde databaseverbinding herstellen, alleen-lezen bestaande projectrollen inventariseren en geïsoleerde testproeven uitvoeren. Bestaande private registers blijven leidend; geen nieuwe testers uitgenodigd.
+
+## Drievoet — bronimport (21 december 2026)
+
+Uitsluitend de aangeleverde Google Sheets zijn in een afzonderlijke gecontroleerde SQLite-import opgenomen, met bron- en celherkomst. Actieve Corpus-opslag en testpublicatie ongewijzigd. Vervolg: actuele volledige Corpus-bundel beschikbaar maken, gecontroleerd samenvoegen en testprojectie vernieuwen. De private overdrachtsstand is bijgewerkt.
