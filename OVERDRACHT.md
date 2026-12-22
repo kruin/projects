@@ -21,3 +21,32 @@ Werkelijke toegang en bevoegdheid van elke uitvoerder moeten afzonderlijk worden
 ## Copilot — 22 december 2026
 
 De [startinstructie](COPILOT-START.md) en repositorybrede [.github/copilot-instructions.md](.github/copilot-instructions.md) maken het projectgeheugen bruikbaar voor GitHub Copilot. Geen overdracht van persoonlijke chatgeschiedenis, automatische rechtenverlening of externe dienstauthenticatie. Selecteer de relevante repository als context; laat eerst de huidige werkstand en exacte volgende stap terugmelden. Bevoegde private beheerders bewaren volledige operationele checkpoints in hun project; publiek uitsluitend deze geschoonde route.
+
+## Platformonafhankelijke overdracht — 23 december 2026
+
+ChatGPT, Codex en Copilot werken op dezelfde geautoriseerde GitHub-repositories. Q/T is een accountwissel, geen project- of platformwissel. Chats, persoonlijke herinneringen, lokale wijzigingen, externe logins en lopende processen worden niet automatisch meegenomen. Kies een uitvoerder met de benodigde toegang en mogelijkheden.
+
+### Checkpoint en hervatcontract
+
+Per project is er één actuele werkstand in de bestaande beheerbron (GraphLite: PROJECT_STATE_CURRENT.md; andere projecten: bestaande WERKSTAND.md of actuele vastgelegde projectstatus). Een openbare samenvatting dient slechts als ingang. Registreer bij start en ieder betekenisvol checkpoint op de actieve branch, met inachtneming van privacy:
+
+- datum, project, taak/issue-ID of concrete opdracht, acceptatiecriteria, status (actief / gepauzeerd / geblokkeerd / gereed voor beoordeling / afgerond);
+- actieve schrijver en overdrachtsrichting (platform en Q/T alleen waar privé passend);
+- repository, branch, uitgangscommit en laatste bruikbare codecommit; PR-link indien aanwezig;
+- keuzes, relevante bestanden, gewijzigde onderdelen; links naar versiegebonden bron en geautoriseerde artifacts met integriteitscontrole indien nodig;
+- werkelijk uitgevoerde tests met exacte kandidaat, resultaten en bewijs; niet-uitgevoerde tests apart;
+- beperkingen, externe toegangsbehoefte (nooit een sleutel), risico's, open punten en één exacte volgende handeling;
+- publicatiestatus: test / beoordeling / goedkeuring / productie gescheiden.
+
+Bij vertrek (ook 'overdracht', 'qt', 'tq' of wisselen van platform): stop verdere wijzigingen, commit en push bruikbaar werk en werkstand op de actieve branch. Verifieer de GitHub-head en geef directe branch/PR- en werkstandlinks. Meld alleen-lokaal werk en onbereikbare artifacts expliciet. Neem bij abrupte limiet het laatste verifieerbare checkpoint als basis; reconstrueer ontbrekend werk niet als feit.
+
+Bij aankomst: lees centrale en lokale AGENTS, werkstand en projectgeheugen op die branch. Vergelijk GitHub-head met checkpoint; neem niet stilzwijgend een andere branch, oude ZIP of publieke kopie. Meld wat aantoonbaar is, ontbrekende toegang en exacte vervolgstap. Bij afwijkend head of actieve ander: stem af, geen overschrijven of force-push. Pas daarna op opdracht doorgaan.
+
+### Acceptatie van een platformwissel
+
+1. Bevoegde uitvoerder leest dezelfde branch en werkstand en rapporteert verwachte commit en taak.
+2. Voert een kleine afgesproken wijziging op een veilige werkbranch uit, test passend en pusht checkpoint met werkstand; geen publicatie.
+3. Andere bevoegde uitvoerder leest het checkpoint, herhaalt relevante controle en vervolgt de taak. Controleer terugrichting eveneens.
+4. Leg bewijs in de private werkstand vast. Documentatie alleen bewijst geen cross-platform toegang of uitvoering. Externe opslag, browser, toolrechten en gebruikersrollen apart verifiëren.
+
+GitHub is het gezamenlijk geheugen. Projecten blijven zelfstandig; bestaande test-, release- en gegevensafspraken gelden. Zie [START.md](START.md).

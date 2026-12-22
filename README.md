@@ -10,6 +10,7 @@ Gebruikers kiezen een project; beheerders kiezen algemeen beheer of een project 
 
 | Bestand | Doel |
 | --- | --- |
+| [START.md](START.md) | Platformonafhankelijk starten en hervatten |
 | [PROJECTEN.md](PROJECTEN.md) | Projectregister, aanmelding en configuratie |
 | [BEHEER.md](BEHEER.md) | Gelijkwaardig beheer, versies, publicatie en herstel |
 | [TESTERS.md](TESTERS.md) | Testers beheren, opdrachten, bevindingen en hertests |
@@ -25,6 +26,6 @@ GitHub Pages publiceert de centrale ingang vanuit main, root als beoogde publica
 
 De huidige ingang is statisch. Configureerbare projectlijst, beheerinterface, centrale rechtenadministratie en automatische releasecontroles zijn ontwerpdoelen totdat implementatie en tests zijn bevestigd.
 
-## Hervatten in GitHub Copilot
+## Platformonafhankelijk hervatten
 
-[Copilot — start en projectdocumentatie](COPILOT-START.md). De repositorydocumentatie is gedeeld projectgeheugen voor alle bevoegde uitvoerders; persoonlijke chatgeschiedenis wordt niet meegestuurd.
+[Start of vervolg in ChatGPT, Codex of Copilot](START.md). GitHub is de gezamenlijke bron; wissel platform of Q/T zonder projecten samen te voegen. Persoonlijke chatgeschiedenis wordt niet meegeleverd. De [overdrachtsregels](OVERDRACHT.md) gelden voor elke uitvoerder.

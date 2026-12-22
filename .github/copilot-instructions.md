@@ -1,13 +1,3 @@
-# Copilot — werkafspraken Kruin
+# GitHub Copilot — adapter naar de gemeenschappelijke Kruin-regels
 
-- Antwoord in het Nederlands met concrete deeplinks naar repositorybestanden, issues, commits, test- en publicatieroutes. Gebruik de afgesproken projectterminologie.
-- GitHub-documentatie is het gedeelde projectgeheugen. Veronderstel geen toegang tot eerdere ChatGPT-chats, persoonlijk geheugen, lokale bestanden, geplande taken of externe diensten.
-- Lees onderstaande startdocumenten daadwerkelijk en vermeld bij hervatting de gebruikte branch/commit, actuele stand, blokkades en concrete volgende stap. Als iets ontbreekt: meld het, verzin niets.
-- Bij “go”, “ga verder” of een nieuw gesprek: hervat volgens het projectprotocol. Maak onderscheid tussen overleg, uitvoeren, controle, beoordeling en publicatie.
-- Eén actieve schrijver per taak/branch; behoud bestaande gegevens, instellingen, functionaliteit en gebruikersbestanden. Herlees vóór wijziging. Geen ongevraagde kosten, hosting, database-, rechten- of productiewijzigingen.
-- Werk bij elke betekenisvolle stap de private werkstand bij met datum, basis, wijzigingen, bewijs (commit/run), open punten, regressies en eerstvolgende stap. Openbare documentatie blijft geschoond.
-- Een testkandidaat, geslaagde test en formele goedkeuring zijn geen productiepublicatie. Publiceer alleen de exact aangewezen, gecontroleerde en expliciet goedgekeurde kandidaat. Test ook desktop/mobiel, gewone reload met warme cache en databehoud. Geen Ctrl+F5 als gebruikersvereiste.
-- Als een externe dienst of private repository niet toegankelijk is: stop voor dat onderdeel en vraag Kruin om de juiste toegang of veilige input; deel nooit secrets, tokens, private data of ongeschoonde logs openbaar.
-
-## Start hier
-Lees [COPILOT-START.md](../COPILOT-START.md), AGENTS.md, README.md, PROJECTEN.md, BEHEER.md, OVERDRACHT.md, WERKSTAND.md en TESTERS.md. Het openbare portaal bevat alleen geschoonde documentatie. Voor operationele taken selecteer ook de bevoegde private beheerrepository. 3B, Drievoet, GraphLite en OpenGraph blijven zelfstandige projecten. Controleer geverifieerde routes en laat huidige producties ongewijzigd bij documentatie- en taakoverdracht.
+Lees [AGENTS.md](../AGENTS.md), [START.md](../START.md) en [OVERDRACHT.md](../OVERDRACHT.md) daadwerkelijk; deze bevatten dezelfde bindende werkwijze voor ChatGPT, Codex en Copilot. Volg de actuele lokale projectinstructies en bevoegde werkstand op de gekozen branch. Antwoord in het Nederlands met concrete deeplinks. Ontbreekt toegang/context, meld dat en stop voor dat onderdeel; veronderstel geen chatgeheugen of extra rechten. Houd test, goedkeuring en publicatie gescheiden.

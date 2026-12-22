@@ -1,6 +1,10 @@
 # WERKSTAND — publiek portaal
 
-Datum: 2026-12-21. De private beheerstand blijft het centrale hervatpunt.
+Datum: 2026-12-23 (overdrachtsprotocol); inhoudelijke projectcontrole hieronder blijft gedateerd. De private beheerstand blijft het centrale hervatpunt.
+
+## Platformonafhankelijke overdracht — 23 december 2026
+
+[START.md](START.md) en [OVERDRACHT.md](OVERDRACHT.md) zijn de gemeenschappelijke route voor ChatGPT, Codex en Copilot. Elke uitvoerder leest en onderhoudt de bestaande werkstand op GitHub; geen platform is leidend. GraphLite behoudt PROJECT_STATE_CURRENT.md en PROJECT_MEMORY.md als eigen bron. Code, appdata, rechten, tests en productie worden niet gewijzigd door deze documentatiestap. Eerstvolgend: de read-only hervatcontrole bij platformwissel, daarna een veilige wederzijdse checkpointproef. Eerdere projectblokkades blijven gelden.
 
 ## Projectcontrole — 21 december 2026
 
