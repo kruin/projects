@@ -30,3 +30,7 @@ Een gedocumenteerde regel is geen geïmplementeerde functie. Onderscheid ontwerp
 ## Testers en overdracht
 
 Raadpleeg [TESTERS.md](TESTERS.md) en de private projectregistratie bij iedere testopdracht. Leg de exacte kandidaat, testopdrachten, feitelijke uitkomsten, bevindingen, hertests en toegangsstatus vast. Werk de private werkstand bij betekenisvolle wijzigingen bij; de publieke werkstand blijft geschoond. Geen testeruitnodiging, uitbreiding van projectscope of toegangsverlening zonder bevoegd akkoord. Testers krijgen geen beheerders- of productierechten; hun resultaat is geen releasegoedkeuring.
+
+## Hervatten in GitHub Copilot — 22 december 2026
+
+Kruin vraagt expliciet overdracht aan Copilot. Gebruik [COPILOT-START.md](COPILOT-START.md) en [.github/copilot-instructions.md](.github/copilot-instructions.md); deze route is een aanvulling op eerdere ChatGPT/Work/Codex-werkwijze. Overleg en geautoriseerde uitvoering kunnen in Copilot worden voortgezet. Identieke hervat-, test-, beveiligings- en publicatieregels gelden. Werk de private werkstand bij iedere betekenisvolle stap bij en behoud een geschoonde openbare samenvatting.

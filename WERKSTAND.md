@@ -64,3 +64,12 @@ Een private SQL-proefkandidaat en acceptatieprotocol voor afzonderlijke projecto
 ## Drievoet — bronimport (21 december 2026)
 
 Uitsluitend de aangeleverde Google Sheets zijn in een afzonderlijke gecontroleerde SQLite-import opgenomen, met bron- en celherkomst. Actieve Corpus-opslag en testpublicatie ongewijzigd. Vervolg: actuele volledige Corpus-bundel beschikbaar maken, gecontroleerd samenvoegen en testprojectie vernieuwen. De private overdrachtsstand is bijgewerkt.
+
+## Overdracht aan Copilot — 22 december 2026
+
+Kruin heeft gevraagd om continuïteit via GitHub-projectdocumentatie. [Startpagina](COPILOT-START.md) en repository-instructies toegevoegd. De bestaande project- en teststatus blijven gelden; overdracht verandert geen toepassing, productiegegevens, rechten, goedkeuring of publicatiebesluit. Private projectgeheugens verwijzen naar de actuele bron, blokkades en concrete vervolgtaken; privé-artefacten blijven uitsluitend in geautoriseerde private opslag. Copilot-sessie en externe platformrechten afzonderlijk te bevestigen.
+
+1. Open Copilot met de bevoegde GitHub-identiteit, voeg relevante repository toe, laat de actuele projectstatus read-only samenvatten.
+2. 3B: H1 parallelcorrectie en technische vervolgproeven Testers volgens private werkstand.
+3. Drievoet: volledige actuele Corpus-bundel terugvinden, stagingbronimport vergelijken en private testprojectie controleren. Geen overschrijving door oudere DB.
+4. GraphLite: actuele bron, werkelijke UP-ONLY-slots en grammaticale/beveiligde releaseacceptatie toetsen. OpenGraph: werkend publieksadres en versie bevestigen.

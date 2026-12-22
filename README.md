@@ -24,3 +24,7 @@ Deze repository bevat openbare portalcode en algemene documentatie. Persoonsgege
 GitHub Pages publiceert de centrale ingang vanuit main, root als beoogde publicatieroute. Projectpublicaties blijven onafhankelijk. Bestaande projectfunctionaliteit en data blijven behouden.
 
 De huidige ingang is statisch. Configureerbare projectlijst, beheerinterface, centrale rechtenadministratie en automatische releasecontroles zijn ontwerpdoelen totdat implementatie en tests zijn bevestigd.
+
+## Hervatten in GitHub Copilot
+
+[Copilot — start en projectdocumentatie](COPILOT-START.md). De repositorydocumentatie is gedeeld projectgeheugen voor alle bevoegde uitvoerders; persoonlijke chatgeschiedenis wordt niet meegestuurd.
