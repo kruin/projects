@@ -1,5 +1,9 @@
 # WERKSTAND — publiek portaal
 
+## Drievoet – CDV detailkandidaat, 26 december 2026
+
+Een private, databasegestuurde lokale leesproef is in de beheerrepository vastgelegd. Technische HTTP-controles geslaagd; browseracceptatie, aansluiting op de bestaande online app en afzonderlijke toegangsverificatie staan nog open. Geen publieke onderzoeksdata, actieve corpuswijziging, testpublicatie of productiewijziging. De private werkstand blijft leidend.
+
 ## Drievoet – Complex De Velden (CDV), 26 december 2026
 
 De individuele Meerlingreviews en een afzonderlijke onderzoekswerklaag zijn in de private projectomgeving vastgelegd. Het gedeelde GitHub-geheugen en de private werkstand zijn bijgewerkt; de volgende stap is de geautoriseerde database-aansluiting op de bestaande app en afzonderlijke beoordeling. Geen actieve corpus- of productiewijziging, geen testpublicatie en geen nieuwe redactionele goedkeuring. Private onderzoeksgegevens, bronbestanden, toegangsdetails en technische checkpoints blijven uitsluitend in de private omgeving. De eerdere Corpus-vervolgtaak en overige projectblokkades blijven gelden.
