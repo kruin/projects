@@ -50,3 +50,8 @@ Bij aankomst: lees centrale en lokale AGENTS, werkstand en projectgeheugen op di
 4. Leg bewijs in de private werkstand vast. Documentatie alleen bewijst geen cross-platform toegang of uitvoering. Externe opslag, browser, toolrechten en gebruikersrollen apart verifiëren.
 
 GitHub is het gezamenlijk geheugen. Projecten blijven zelfstandig; bestaande test-, release- en gegevensafspraken gelden. Zie [START.md](START.md).
+
+
+## Drievoet – CDV (26 december 2026)
+
+CDV is als zelfstandig onderzoeksdeel onder Semantisch overgedragen binnen de bestaande private Drievoet-beheeromgeving. Hervat aan de hand van de actuele private werkstand en het centrale hervatcontract; de onderzoekswerklaag is geen vervanging van het actieve corpus. Koppel uitsluitend in de geautoriseerde omgeving, toets vóór goedkeuring en publiceer niets zonder afzonderlijk besluit. Elke uitvoerder controleert eigen toegang; de publieke portal verleent geen rechten. Geen broncorpus of private onderzoeksnotities in de publieke repository.
