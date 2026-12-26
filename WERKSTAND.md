@@ -1,5 +1,9 @@
 # WERKSTAND — publiek portaal
 
+## Drievoet – besloten CDV-testkandidaat, 26 december 2026
+
+Een afgeschermde browserkandidaat is privé voorbereid op de bestaande voorzieningen. Lokale projectie- en gesimuleerde interfacecontroles zijn geslaagd. Geautoriseerde database-aansluiting, toegangstoets en live browseracceptatie staan nog open; geen online testuitrol, openbare onderzoeksdata of productiewijziging. De private werkstand is leidend.
+
 ## Drievoet – CDV vervolgonderzoek, 26 december 2026
 
 De private onderzoekslaag en lokale leesproef zijn aangevuld; Kruins oorspronkelijke groepering en beoordelingen blijven behouden. De technische regressiecontrole is geslaagd; verdere broncontrole, redactionele beoordeling, browseracceptatie en bestaande online app-aansluiting blijven open. Geen publieke onderzoeksdata of productie-uitrol. De private werkstand is bijgewerkt en leidend.
