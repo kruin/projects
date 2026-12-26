@@ -1,5 +1,9 @@
 # WERKSTAND — publiek portaal
 
+## Drievoet – CDV vervolgonderzoek, 26 december 2026
+
+De private onderzoekslaag en lokale leesproef zijn aangevuld; Kruins oorspronkelijke groepering en beoordelingen blijven behouden. De technische regressiecontrole is geslaagd; verdere broncontrole, redactionele beoordeling, browseracceptatie en bestaande online app-aansluiting blijven open. Geen publieke onderzoeksdata of productie-uitrol. De private werkstand is bijgewerkt en leidend.
+
 ## Drievoet – CDV directe broncontrole, 26 december 2026
 
 De private CDV-onderzoekslaag is aangevuld met individuele directe woordenboekcontroles en de lokale leesproef is opnieuw technisch getoetst. De bestaande brongegevens en beoordelingen blijven intact. De private werkstand bevat vervolgonderzoek en beperkingen. Geen publieke onderzoeksdata, online test- of productiewijziging; browseracceptatie en aansluiting op de bestaande online app blijven open.
